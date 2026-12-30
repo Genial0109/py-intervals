@@ -11,4 +11,4 @@ def merge_intervals(intervals):
 
 def total_length(intervals):
     """Sum of end - start over the intervals."""
-    return sum(end - start for start, end in intervals)
+    return sum(e - s for s, e in intervals)
