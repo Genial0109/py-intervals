@@ -8,3 +8,7 @@ def test_overlapping():
 
 def test_total_length():
     assert total_length([(1, 3), (5, 6)]) == 3
+
+
+def test_no_intervals():
+    assert merge_intervals([]) == []
